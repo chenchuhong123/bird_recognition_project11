@@ -1,0 +1,65 @@
+# ===================== 虚拟环境 Python 依赖 =====================
+.venv*/
+venv/
+env/
+ENV/
+*.venv
+*.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env.bak/
+venv.bak/
+
+# ===================== 数据集、模型权重、训练输出 =====================
+data/
+dataset/
+datasets/
+checkpoints/
+weights/
+models/
+output/
+outputs/
+logs/
+runs/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.pkl
+*.npy
+*.npz
+
+# ===================== VS Code 编辑器文件 =====================
+.vscode/
+*.code-workspace
+.vs/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===================== 压缩包、缓存、临时文件 =====================
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.log
+*.tmp
+*.temp
+cache/
+.ipynb_checkpoints/
+
+# ===================== 系统隐藏文件 =====================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+# Windows
+Thumbs.db
+Desktop.ini
